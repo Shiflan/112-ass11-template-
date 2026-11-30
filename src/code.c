@@ -942,3 +942,4 @@ void test_anagram_with_qsort(void)
     TEST_ASSERT_EQUAL_INT_MESSAGE(1, is_anagram("a", "a"), "check for \"a\" and \"a\"");
 }
 
+//Test 1 push
