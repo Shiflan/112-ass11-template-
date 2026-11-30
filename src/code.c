@@ -5,11 +5,6 @@
 #include "unity.h"
 #include "code.h"
 
-int getZero(void)
-{
-    return 0;
-}
-
 /*
  * Every test below is a skeleton that already compiles and FAILS on purpose.
  * Replace the TEST_FAIL_MESSAGE line with your assertions.
@@ -951,3 +946,4 @@ void test_anagram_with_qsort(void)
 //Test 2 push
 //Test 3 push
 //Test 4 push
+//Hopeful push, probably wrong though. 
