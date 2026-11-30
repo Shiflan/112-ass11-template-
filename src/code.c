@@ -5,6 +5,11 @@
 #include "unity.h"
 #include "code.h"
 
+int getZero(void)
+{
+    return 0;
+}
+
 /*
  * Every test below is a skeleton that already compiles and FAILS on purpose.
  * Replace the TEST_FAIL_MESSAGE line with your assertions.
